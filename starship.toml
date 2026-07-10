@@ -68,7 +68,7 @@ format = "[ $symbol ]($style)"
 disabled = false
 
 [character]
-success_symbol = "[❯](bold cyan)"
+success_symbol = "[❯](bold white)"
 error_symbol = "[❯](bold red)"
 
 [os.symbols]
