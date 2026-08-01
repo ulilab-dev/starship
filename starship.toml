@@ -7,12 +7,12 @@ $directory\
 [](fg:#adb5bd bg:#6c757d)\
 $git_branch\
 $git_status\
-[](fg:#6c757d bg:#343a40)\
 $nodejs\
 $bun\
 $rust\
 $golang\
 $php\
+[](fg:#6c757d bg:#343a40)\
 [ ](fg:#343a40)\
 \n$character"""
 
